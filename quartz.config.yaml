@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: garden.mark.workers.dev
+  baseUrl: garden.makimasdog.workers.dev
   ignorePatterns:
     - private
     - templates
