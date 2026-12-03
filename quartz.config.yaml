@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: mark.github.io/quartz
+  baseUrl: garden.mark.workers.dev
   ignorePatterns:
     - private
     - templates
